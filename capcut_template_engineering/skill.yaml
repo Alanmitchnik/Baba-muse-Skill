@@ -1,0 +1,25 @@
+name: capcut_template_engineering
+title: CapCut template engineering
+description: Build a reusable CapCut template with fixed layers that survive media replacement and pass a replacement test before publishing.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 73bc5824
+  - 00b79f2b
+  - 3a824dbe
+  - 600c64e7
+  - 4e36cabf
+  - 1c13ff7b
+  - 140cdde9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Zero CapCut template turns in the window where effects are baked into the replaceable clip or income is projected before Creator Center access is confirmed in the app or a template is published without a replacement test
+    window_days: 30
+  needs_review: false
+  rationale: The user corrected a baked confetti suggestion and stated the fixed layer principle in 140cdde9 and 73bc5824, then approved a universal one slot design in 00b79f2b. The assistant corrected a guaranteed one dollar per install claim in 4e36cabf and found Creator Center absent on the web twice in 600c64e7, and a Seedance clip failed quality control for missing confetti in 1c13ff7b. Skill search returned only video_shorts_tim_ai for Shorts assembly and connector search returned no CapCut match, so no existing document covers template publishing. The new skill codifies fixed layers, the replacement test, and the Creator Center and rights gates.
+  reviewed_at: 2026-11-28T10:05:21.323683+00:00
+  review_after: 2026-12-28T10:05:21.323683+00:00
+  run_id: sirun_039384c33ab54b8d850aa6eff63c1bde

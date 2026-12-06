@@ -1,0 +1,25 @@
+name: airdrop_browser_routing
+title: Route airdrop browser tasks and verify receipts
+description: Use alongside airdrop-agent to route each airdrop task to the browser that can finish it and verify server receipts before marking work done.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 5eaf29ab-ca43-43ba-b4fe-d1fbd7cf6b97
+  - 375c7020-9c5c-4a54-8165-ecf53cc9f947
+  - 1b30a721-f62e-4fc1-aed3-fcfc3a291775
+  - 0524cc43-b2f9-4bc2-b777-211fc78d7f97
+  - 7eddd4d5-29c9-4cf3-8dc4-e5875ea172d3
+  - runtime-child:cf122dcd-311b-59b8-bc2d-29708cc388ca
+  - /home/hatch/workspace/custom-skills/airdrop-agent/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Zero turns in the window where a wallet connect is started in the cloud browser, a pr.social task is started in the cloud browser, a Verify tap is retried in a single-tab phone browser after the opened link marker is lost, or a tracker step is set to done without a server receipt, transaction hash or points change as proof
+    window_days: 30
+  needs_review: false
+  rationale: In the window the assistant started pr.social in cloud and failed Turnstile before the user corrected to in-app browser, tried Folester wallet connect through cloud takeover and a new Phantom install and warned against entering a seed phrase, lost a Zentra Verify because the single-tab phone browser reset the opened link marker, and flipped a Dead Letter Club status between done and needs user based on a local SEALED screen and a reload test. The Zentra cron run 5eaf29ab-ca43-43ba-b4fe-d1fbd7cf6b97 failed and related cron workers 375c7020-9c5c-4a54-8165-ecf53cc9f947, 1b30a721-f62e-4fc1-aed3-fcfc3a291775, 0524cc43-b2f9-4bc2-b777-211fc78d7f97 and 7eddd4d5-29c9-4cf3-8dc4-e5875ea172d3 paused for user action or offline device. Skill search for browser wallet connect and airdrop verification returned no skill that routes surface choice and receipt verification as one method, and the two managed skills in the window cover artifact delivery limits and CapCut template engineering only. This repaired skill states its boundary with airdrop-agent at /home/hatch/workspace/custom-skills/airdrop-agent/SKILL.md, defers tracker vocabulary and columns to that skill using proses and the other fixed statuses, and states the autonomous cloud exception with pr.social and wallet connects excluded.
+  review_after: 2027-01-04T10:06:28.938734+00:00
+  reviewed_at: 2026-12-05T10:06:28.938734+00:00
+  run_id: sirun_61bc967ff59444eabd2cba41fca8bad6

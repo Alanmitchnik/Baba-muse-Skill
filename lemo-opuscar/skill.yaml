@@ -1,0 +1,5 @@
+name: "lemo-opuscar"
+title: "Lemo-Opuscar Film Maker"
+description: "Direct and produce a short film made entirely in code, in one of 99 styles of the Lemo-Opuscar library (e.g. Watercolor Brush, Ukiyo-e, 1930s Rubber Hose Cartoon, Neon Tubes, 16-bit Pixel RPG). Use when Baba asks for a video, film, short, promo, explainer or animation in a named style, or wants a film about his own topic (YouTube Shorts) without a video-generation model. Films are rendered frame by frame with canvas/WebGL + ffmpeg; no video model, no credits, free."
+category: "Work and knowledge"
+include_in_prompt: true

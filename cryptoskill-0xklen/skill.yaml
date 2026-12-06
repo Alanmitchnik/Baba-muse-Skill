@@ -1,0 +1,5 @@
+name: "cryptoskill-0xklen"
+title: "Cryptoskill 0xklen — Pre-Claim Verification"
+description: "Two pre-claim verification checklists adapted from 0xklen: verify an NFT airdrop claim contract (frozen snapshot, committed Merkle root, single claim) and screen an airdrop recipient list for sybil clusters. Read-only checks only; use before Baba claims or joins an airdrop."
+category: "Work and knowledge"
+include_in_prompt: true

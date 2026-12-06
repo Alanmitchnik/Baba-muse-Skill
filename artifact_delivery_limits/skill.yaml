@@ -1,0 +1,24 @@
+name: artifact_delivery_limits
+title: Artifact delivery limits
+description: State what a Muse-built artifact, widget or app can and cannot do on the user's device before describing how to install or use it.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - fea9fd3e
+  - 1c2f7a0c
+  - 7f5a1625
+  - c601ed9d
+  - 5a6cbd24
+  - cfd24bb9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Zero turns in the window where a Muse artifact, widget or app is described as native, home screen installable or an APK before its in-Muse limit is stated
+    window_days: 30
+  needs_review: false
+  rationale: 'The assistant first presented Pantau Trading as installable on the Android home screen with a 15 minute refresh and gave Android install steps, then fixed a blank loading screen, and only after the user''s screenshot and ''Tidak ada'' in the Android widget list admitted it is only a widget inside Muse with no APK possible. The misclaim cost several turns and left the user confused. No existing skill covers this: skill_search for artifact, widget and native app limits returned only unrelated skills such as home_control and muse_feedback, and the inventory lists 0 learned skills, so there is nothing to consolidate or amend. The new skill states the deliverable form first, forbids unverified install and refresh promises, and requires a plain correction when a wrong promise is found.'
+  review_after: 2026-12-23T10:09:49.880481+00:00
+  reviewed_at: 2026-11-23T10:09:49.880481+00:00
+  run_id: sirun_f9eb8873e41b47db93a62e91dab3b0eb

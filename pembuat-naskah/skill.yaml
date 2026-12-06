@@ -1,0 +1,5 @@
+name: "pembuat-naskah"
+title: "Pembuat Naskah — Script Writer"
+description: "Pembuat Naskah writes 30-second video scripts in simple clear Indonesian: hook in the first 3 seconds, 5 scenes of 6 seconds, one thought per scene, short plain sentences for children aged 4 to 15. Use whenever Hanif needs a narration script for a Shorts video."
+category: "Work and knowledge"
+include_in_prompt: true

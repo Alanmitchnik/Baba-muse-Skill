@@ -1,0 +1,5 @@
+name: "seedance-2.5-60s"
+title: "Seedance 2.5 60s"
+description: "Generate Seedance 2.5 video with the true 4 to 60 second capability, text-to-video or image-to-video in 9:16 for Shorts, using reference images and video as actual inputs."
+category: "Work and knowledge"
+include_in_prompt: true
