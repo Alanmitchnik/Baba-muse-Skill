@@ -107,7 +107,6 @@ Pekerjaan sehari-hari di Muse: kirim email, isi form web, cari di browser, kelol
 
 ## Yang sengaja tidak ikut di sini
 
-- `airdrop-agent`, `airdrop-research`, `clipper` — berisi data pribadi (email, alamat wallet), jadi tidak di-upload ke publik.
 - 293 skill dari Muse Skill Collection (Design, Marketing, Coding, dll.) tidak di-upload ulang di repo ini — ambil langsung dari repo aslinya (gratis, publik): https://github.com/muse-skill-collection/muse-skills-collection
 
 ## Catatan
